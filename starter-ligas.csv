@@ -1,0 +1,274 @@
+id;nome;pais;tipo
+BRA;Liga Brasileira;BRA;nacional
+BRAc;Taça Nacional (Brasil);BRA;copa
+BRAs;Supertaça (Brasil);BRA;supercopa
+ARG;Liga Argentina;ARG;nacional
+ARGc;Taça Nacional (Argentina);ARG;copa
+ARGs;Supertaça (Argentina);ARG;supercopa
+BOL;Liga Boliviana;BOL;nacional
+BOLc;Taça Nacional (Bolívia);BOL;copa
+BOLs;Supertaça (Bolívia);BOL;supercopa
+PAR;Liga Paraguaia;PAR;nacional
+PARc;Taça Nacional (Paraguai);PAR;copa
+PARs;Supertaça (Paraguai);PAR;supercopa
+CHI;Liga Chilena;CHI;nacional
+CHIc;Taça Nacional (Chile);CHI;copa
+CHIs;Supertaça (Chile);CHI;supercopa
+URU;Liga Uruguaia;URU;nacional
+URUc;Taça Nacional (Uruguai);URU;copa
+URUs;Supertaça (Uruguai);URU;supercopa
+COL;Liga Colombiana;COL;nacional
+COLc;Taça Nacional (Colômbia);COL;copa
+COLs;Supertaça (Colômbia);COL;supercopa
+PER;Liga Peruana;PER;nacional
+PERc;Taça Nacional (Peru);PER;copa
+PERs;Supertaça (Peru);PER;supercopa
+EQU;Liga Equatoriana;EQU;nacional
+EQUc;Taça Nacional (Equador);EQU;copa
+EQUs;Supertaça (Equador);EQU;supercopa
+VEN;Liga Venezuelana;VEN;nacional
+VENc;Taça Nacional (Venezuela);VEN;copa
+VENs;Supertaça (Venezuela);VEN;supercopa
+ING;Liga Inglesa;ING;nacional
+INGc;Taça Nacional (Inglaterra);ING;copa
+INGs;Supertaça (Inglaterra);ING;supercopa
+ESP;Liga Espanhola;ESP;nacional
+ESPc;Taça Nacional (Espanha);ESP;copa
+ESPs;Supertaça (Espanha);ESP;supercopa
+ITA;Liga Italiana;ITA;nacional
+ITAc;Taça Nacional (Itália);ITA;copa
+ITAs;Supertaça (Itália);ITA;supercopa
+ALE;Liga Alemã;ALE;nacional
+ALEc;Taça Nacional (Alemanha);ALE;copa
+ALEs;Supertaça (Alemanha);ALE;supercopa
+FRA;Liga Francesa;FRA;nacional
+FRAc;Taça Nacional (França);FRA;copa
+FRAs;Supertaça (França);FRA;supercopa
+POR;Liga Portuguesa;POR;nacional
+PORc;Taça Nacional (Portugal);POR;copa
+PORs;Supertaça (Portugal);POR;supercopa
+HOL;Liga Holandesa;HOL;nacional
+HOLc;Taça Nacional (Holanda);HOL;copa
+HOLs;Supertaça (Holanda);HOL;supercopa
+BEL;Liga Belga;BEL;nacional
+BELc;Taça Nacional (Bélgica);BEL;copa
+BELs;Supertaça (Bélgica);BEL;supercopa
+TUR;Liga Turca;TUR;nacional
+TURc;Taça Nacional (Turquia);TUR;copa
+TURs;Supertaça (Turquia);TUR;supercopa
+ESC;Liga Escocesa;ESC;nacional
+ESCc;Taça Nacional (Escócia);ESC;copa
+AUT;Liga Austríaca;AUT;nacional
+AUTc;Taça Nacional (Áustria);AUT;copa
+SUI;Liga Suíça;SUI;nacional
+SUIc;Taça Nacional (Suíça);SUI;copa
+DIN;Liga Dinamarquesa;DIN;nacional
+DINc;Taça Nacional (Dinamarca);DIN;copa
+NOR;Liga Norueguesa;NOR;nacional
+NORc;Taça Nacional (Noruega);NOR;copa
+GRE;Liga Grega;GRE;nacional
+GREc;Taça Nacional (Grécia);GRE;copa
+GREs;Supertaça (Grécia);GRE;supercopa
+UCR;Liga Ucraniana;UCR;nacional
+UCRc;Taça Nacional (Ucrânia);UCR;copa
+TCH;Liga Tcheca;TCH;nacional
+TCHc;Taça Nacional (Tchéquia);TCH;copa
+CRO;Liga Croata;CRO;nacional
+CROc;Taça Nacional (Croácia);CRO;copa
+POL;Liga Polonesa;POL;nacional
+POLc;Taça Nacional (Polônia);POL;copa
+POLs;Supertaça (Polônia);POL;supercopa
+SUE;Liga Sueca;SUE;nacional
+SUEc;Taça Nacional (Suécia);SUE;copa
+ROM;Liga Romena;ROM;nacional
+ROMc;Taça Nacional (Romênia);ROM;copa
+ROMs;Supertaça (Romênia);ROM;supercopa
+SER;Liga Sérvia;SER;nacional
+SERc;Taça Nacional (Sérvia);SER;copa
+RUS;Liga Russa;RUS;nacional
+RUSc;Taça Nacional (Rússia);RUS;copa
+RUSs;Supertaça (Rússia);RUS;supercopa
+SAU;Liga Saudita;SAU;nacional
+SAUc;Taça Nacional (Arábia Saudita);SAU;copa
+SAUs;Supertaça (Arábia Saudita);SAU;supercopa
+MEX;Liga Mexicana;MEX;nacional
+MEXc;Taça Nacional (México);MEX;copa
+MEXs;Supertaça (México);MEX;supercopa
+EUA;Liga Estadunidense;EUA;nacional
+EUAc;Taça Nacional (Estados Unidos);EUA;copa
+EUAs;Supertaça (Estados Unidos);EUA;supercopa
+JAP;Liga Japonesa;JAP;nacional
+JAPc;Taça Nacional (Japão);JAP;copa
+JAPs;Supertaça (Japão);JAP;supercopa
+CAT;Liga Catari;CAT;nacional
+CATc;Taça Nacional (Catar);CAT;copa
+CATs;Supertaça (Catar);CAT;supercopa
+EAU;Liga Emiradense;EAU;nacional
+EAUc;Taça Nacional (Emirados Árabes);EAU;copa
+EAUs;Supertaça (Emirados Árabes);EAU;supercopa
+CHP;Liga Cipriota;CHP;nacional
+CHPc;Taça Nacional (Chipre);CHP;copa
+CHPs;Supertaça (Chipre);CHP;supercopa
+AFS;Liga Sul-Africana;AFS;nacional
+AFSc;Taça Nacional (África do Sul);AFS;copa
+AFSs;Supertaça (África do Sul);AFS;supercopa
+COR;Liga Sul-Coreana;COR;nacional
+CORc;Taça Nacional (Coreia do Sul);COR;copa
+CORs;Supertaça (Coreia do Sul);COR;supercopa
+MAR;Liga Marroquina;MAR;nacional
+MARc;Taça Nacional (Marrocos);MAR;copa
+MARs;Supertaça (Marrocos);MAR;supercopa
+BUL;Liga Búlgara;BUL;nacional
+BULc;Taça Nacional (Bulgária);BUL;copa
+BULs;Supertaça (Bulgária);BUL;supercopa
+EGI;Liga Egípcia;EGI;nacional
+EGIc;Taça Nacional (Egito);EGI;copa
+EGIs;Supertaça (Egito);EGI;supercopa
+HUN;Liga Húngara;HUN;nacional
+HUNc;Taça Nacional (Hungria);HUN;copa
+HUNs;Supertaça (Hungria);HUN;supercopa
+IRA;Liga Iraniana;IRA;nacional
+IRAc;Taça Nacional (Irã);IRA;copa
+IRAs;Supertaça (Irã);IRA;supercopa
+ESL;Liga Eslovena;ESL;nacional
+ESLc;Taça Nacional (Eslovênia);ESL;copa
+ESLs;Supertaça (Eslovênia);ESL;supercopa
+ARL;Liga Argelina;ARL;nacional
+ARLc;Taça Nacional (Argélia);ARL;copa
+ARLs;Supertaça (Argélia);ARL;supercopa
+AZE;Liga Azeri;AZE;nacional
+AZEc;Taça Nacional (Azerbaijão);AZE;copa
+AZEs;Supertaça (Azerbaijão);AZE;supercopa
+CRC;Liga Costarriquenha;CRC;nacional
+CRCc;Taça Nacional (Costa Rica);CRC;copa
+CRCs;Supertaça (Costa Rica);CRC;supercopa
+SVK;Liga Eslovaca;SVK;nacional
+SVKc;Taça Nacional (Eslováquia);SVK;copa
+SVKs;Supertaça (Eslováquia);SVK;supercopa
+CAZ;Liga Cazaque;CAZ;nacional
+CAZc;Taça Nacional (Cazaquistão);CAZ;copa
+CAZs;Supertaça (Cazaquistão);CAZ;supercopa
+CHN;Liga Chinesa;CHN;nacional
+CHNc;Taça Nacional (China);CHN;copa
+CHNs;Supertaça (China);CHN;supercopa
+ISR;Liga Israelense;ISR;nacional
+ISRc;Taça Nacional (Israel);ISR;copa
+ISRs;Supertaça (Israel);ISR;supercopa
+BOS;Liga Bósnia;BOS;nacional
+BOSc;Taça Nacional (Bósnia);BOS;copa
+BOSs;Supertaça (Bósnia);BOS;supercopa
+AUS;Liga Australiana;AUS;nacional
+AUSc;Taça Nacional (Austrália);AUS;copa
+AUSs;Supertaça (Austrália);AUS;supercopa
+UZB;Liga Uzbeque;UZB;nacional
+UZBc;Taça Nacional (Uzbequistão);UZB;copa
+UZBs;Supertaça (Uzbequistão);UZB;supercopa
+TAI;Liga Tailandesa;TAI;nacional
+TAIc;Taça Nacional (Tailândia);TAI;copa
+TAIs;Supertaça (Tailândia);TAI;supercopa
+IRQ;Liga Iraquiana;IRQ;nacional
+IRQc;Taça Nacional (Iraque);IRQ;copa
+IRQs;Supertaça (Iraque);IRQ;supercopa
+RDC;Liga Congolesa;RDC;nacional
+RDCc;Taça Nacional (RD Congo);RDC;copa
+RDCs;Supertaça (RD Congo);RDC;supercopa
+TUN;Liga Tunisiana;TUN;nacional
+TUNc;Taça Nacional (Tunísia);TUN;copa
+TUNs;Supertaça (Tunísia);TUN;supercopa
+ALB;Liga Albanesa;ALB;nacional
+ALBc;Taça Nacional (Albânia);ALB;copa
+ALBs;Supertaça (Albânia);ALB;supercopa
+HON;Liga Hondurenha;HON;nacional
+HONc;Taça Nacional (Honduras);HON;copa
+HONs;Supertaça (Honduras);HON;supercopa
+FIN;Liga Finlandesa;FIN;nacional
+FINc;Taça Nacional (Finlândia);FIN;copa
+FINs;Supertaça (Finlândia);FIN;supercopa
+ISL;Liga Islandesa;ISL;nacional
+ISLc;Taça Nacional (Islândia);ISL;copa
+ISLs;Supertaça (Islândia);ISL;supercopa
+GEO;Liga Georgiana;GEO;nacional
+GEOc;Taça Nacional (Geórgia);GEO;copa
+GEOs;Supertaça (Geórgia);GEO;supercopa
+IDN;Liga Indonésia;IDN;nacional
+IDNc;Taça Nacional (Indonésia);IDN;copa
+IDNs;Supertaça (Indonésia);IDN;supercopa
+MAL;Liga Malaia;MAL;nacional
+MALc;Taça Nacional (Malásia);MAL;copa
+MALs;Supertaça (Malásia);MAL;supercopa
+GUA;Liga Guatemalteca;GUA;nacional
+GUAc;Taça Nacional (Guatemala);GUA;copa
+GUAs;Supertaça (Guatemala);GUA;supercopa
+CAN;Liga Canadense;CAN;nacional
+CANc;Taça Nacional (Canadá);CAN;copa
+CANs;Supertaça (Canadá);CAN;supercopa
+VIE;Liga Vietnamita;VIE;nacional
+VIEc;Taça Nacional (Vietnã);VIE;copa
+VIEs;Supertaça (Vietnã);VIE;supercopa
+BLR;Liga Bielorrussa;BLR;nacional
+BLRc;Taça Nacional (Bielorrússia);BLR;copa
+BLRs;Supertaça (Bielorrússia);BLR;supercopa
+SLV;Liga Salvadorenha;SLV;nacional
+SLVc;Taça Nacional (El Salvador);SLV;copa
+SLVs;Supertaça (El Salvador);SLV;supercopa
+ARM;Liga Armênia;ARM;nacional
+ARMc;Taça Nacional (Armênia);ARM;copa
+ARMs;Supertaça (Armênia);ARM;supercopa
+LTU;Liga Lituana;LTU;nacional
+LTUc;Taça Nacional (Lituânia);LTU;copa
+LTUs;Supertaça (Lituânia);LTU;supercopa
+IRL;Liga Irlandesa;IRL;nacional
+IRLc;Taça Nacional (Irlanda);IRL;copa
+IRLs;Supertaça (Irlanda);IRL;supercopa
+PAN;Liga Panamenha;PAN;nacional
+PANc;Taça Nacional (Panamá);PAN;copa
+PANs;Supertaça (Panamá);PAN;supercopa
+IND;Liga Indiana;IND;nacional
+INDc;Taça Nacional (Índia);IND;copa
+INDs;Supertaça (Índia);IND;supercopa
+NGA;Liga Nigeriana;NGA;nacional
+NGAc;Taça Nacional (Nigéria);NGA;copa
+NGAs;Supertaça (Nigéria);NGA;supercopa
+MDA;Liga Moldava;MDA;nacional
+MDAc;Taça Nacional (Moldávia);MDA;copa
+MDAs;Supertaça (Moldávia);MDA;supercopa
+ANG;Liga Angolana;ANG;nacional
+ANGc;Taça Nacional (Angola);ANG;copa
+ANGs;Supertaça (Angola);ANG;supercopa
+NZL;Liga Neozelandesa;NZL;nacional
+NZLc;Taça Nacional (Nova Zelândia);NZL;copa
+NZLs;Supertaça (Nova Zelândia);NZL;supercopa
+GAN;Liga Ganesa;GAN;nacional
+GANc;Taça Nacional (Gana);GAN;copa
+GANs;Supertaça (Gana);GAN;supercopa
+MKD;Liga Macedônia;MKD;nacional
+MKDc;Taça Nacional (Macedônia);MKD;copa
+MKDs;Supertaça (Macedônia);MKD;supercopa
+TAN;Liga Tanzaniana;TAN;nacional
+TANc;Taça Nacional (Tanzânia);TAN;copa
+TANs;Supertaça (Tanzânia);TAN;supercopa
+EST;Liga Estoniana;EST;nacional
+ESTc;Taça Nacional (Estônia);EST;copa
+ESTs;Supertaça (Estônia);EST;supercopa
+LET;Liga Letã;LET;nacional
+LETc;Taça Nacional (Letônia);LET;copa
+LETs;Supertaça (Letônia);LET;supercopa
+GAL;Liga Galesa;GAL;nacional
+GALc;Taça Nacional (País de Gales);GAL;copa
+GALs;Supertaça (País de Gales);GAL;supercopa
+TAH;Liga Taitiana;TAH;nacional
+TAHc;Taça Nacional (Taiti);TAH;copa
+TAHs;Supertaça (Taiti);TAH;supercopa
+FIJ;Liga Fijiana;FIJ;nacional
+FIJc;Taça Nacional (Fiji);FIJ;copa
+FIJs;Supertaça (Fiji);FIJ;supercopa
+SMR;Liga Samarinesa;SMR;nacional
+SMRc;Taça Nacional (San Marino);SMR;copa
+SMRs;Supertaça (San Marino);SMR;supercopa
+lib;Copa dos Campeões;CON;continental
+sul;Copa Continental;CON;continental
+rec;Supercopa Continental;CON;continental
+uc;Liga Europeia dos Campeões;UEFA;continental
+ue;Taça Europeia;UEFA;continental
+uf;Taça das Conferências;UEFA;continental
+us;Supertaça Europeia;UEFA;continental
